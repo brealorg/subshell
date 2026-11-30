@@ -135,7 +135,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 - **New-post notifications** for up to ten communities you watch, and optionally each new comment. Each one says what arrived and where ("New post in r/name") and shows the community's icon, except for NSFW posts and hidden content.
 - **What watched communities brought** is listed in Inbox › Activity, one row per community and check ("5 new posts in r/name"), so nothing is lost when a notification is swiped away; it works with notifications turned off too, and what you read stays on the phone.
 - **Direct Chat** and private messages: text, images and GIFs, reactions, typing indicator, delete your own.
-- **Widgets** for the Inbox and for posts from Home or a community. **Launcher shortcuts** for communities (off).
+- **Widgets** for the Inbox and for posts from Home or a community; the Posts widget leaves out what Home leaves out (content filters, hidden posts, read posts with Hide read). **Launcher shortcuts** for communities (off).
 
 </details>
 
@@ -157,10 +157,10 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 - Light, dark or system theme, dynamic colour (Android 12+), pure black. UI size 85 to 110 % and text size 85 to 130 %. Vote buttons as thumbs or arrows, with vote colours.
 - **Theme & colours:** wallpaper colours or one of nine basic colours, each in five styles (Tonal spot, Neutral, Vibrant, Expressive, Monochrome), with contrast at Standard, Medium or High or following Android. Subshell's own orange stays as it was. Settings › Appearance, at the top of the page.
 - Left- or right-handed controls and side menu. Top and bottom bars that hide on scroll. Navigation labels. Communities written as r/name, /r/name or name.
-- Tablets and foldables: navigation rail, list and detail side by side, tabletop posture for video.
+- Tablets and foldables: navigation rail, list and detail side by side (the split avoids a foldable's hinge), tabletop posture for video. Settings follows your one- or two-pane choice and keeps its page when you fold or rotate.
 - Motion follows Android's Remove animations, TalkBack actions on feed cards, 48 dp touch targets.
 - **Languages:** English, Norwegian (Bokmål) and Latin American Spanish, following your phone or Android's per-app language. The Spanish is a draft no native speaker has read yet; corrections are welcome in issue #299.
-- Searchable settings in ten areas.
+- Searchable settings in eleven areas, with Notifications and Privacy & security as areas of their own.
 
 </details>
 
