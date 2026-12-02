@@ -10,7 +10,7 @@ New here? The [README](README.md) has the short version.
 - **Feeds:** Home, Popular, All, and custom feeds you create, edit and favourite. Four layouts: Large, Compact, List (thumbnail on either side), Grid.
 - **Sorting:** Best, Hot, New, Rising, Top, Controversial, with a time range where Reddit offers one. Each community remembers its own sort.
 - **Start feed and default sorts:** choose whether the app opens on Home, Popular or All, how those feeds are sorted, and how a community is sorted until you pick a sort there. Settings › Feeds & content › Feeds.
-- **Your place is kept.** A feed stays where it was when you open a post and go back, per account. Resume where you left off after the app was closed (off), either as you left it or by loading new posts and finding your place within four pages.
+- **Your place is kept.** A feed stays where it was when you open a post and go back, per account, and when you switch to another feed and come back; only a tap on the Home tab takes Home to the top. Resume where you left off after the app was closed (off), either as you left it or by loading new posts and finding your place within four pages.
 - **No "load more" buttons.** Pages and replies load as you scroll.
 - **Unread markers** on posts you have not opened. Hide posts you have read, or forget what counts as read.
 - **Pinned posts** as cards or a compact row. A row saying how many posts your filters hid, with a way to show them (off). A scroll indicator on feeds and threads (off).
@@ -74,9 +74,9 @@ New here? The [README](README.md) has the short version.
 ## Stay informed
 
 - **Inbox:** replies, mentions, private messages, Reddit notices and, for moderators, Mod. Mark read, dismiss, select.
-- **Notifications** per type: replies, mentions, private messages, Reddit notices, Modmail. Messages arrive as conversations and can be answered from the notification.
+- **Notifications** per type: replies, mentions, mentions in posts, private messages, Reddit notices, Modmail. Messages arrive as conversations and can be answered from the notification.
 - **New-post notifications** for up to ten communities you watch, and optionally each new comment. Each one says what arrived and where ("New post in r/name") and shows the community's icon, except for NSFW posts and hidden content.
-- **What watched communities brought** is listed in Inbox › Activity, one row per community and check ("5 new posts in r/name"), so nothing is lost when a notification is swiped away; it works with notifications turned off too, and what you read stays on the phone.
+- **What watched communities brought** is listed in Inbox › Activity, one row per community and check ("5 new posts in r/name"), so nothing is lost when a notification is swiped away; it works with notifications turned off too, and what you read stays on the phone. While Inbox notifications are on, a post that names you as u/yourname shows there too (Reddit's own inbox lists mentions in comments only).
 - **Direct Chat** and private messages: text, images and GIFs, reactions, typing indicator, delete your own.
 - **Widgets** for the Inbox and for posts from Home or a community; the Posts widget leaves out what Home leaves out (content filters, hidden posts, read posts with Hide read). **Launcher shortcuts** for communities (off).
 
@@ -96,7 +96,7 @@ New here? The [README](README.md) has the short version.
 - Left- or right-handed controls and side menu. Top and bottom bars that hide on scroll. Navigation labels. Communities written as r/name, /r/name or name.
 - Tablets and foldables: navigation rail, list and detail side by side (the split avoids a foldable's hinge), tabletop posture for video. Settings follows your one- or two-pane choice and keeps its page when you fold or rotate.
 - Motion follows Android's Remove animations, TalkBack actions on feed cards, 48 dp touch targets.
-- **Languages:** English, Norwegian (Bokmål) and Latin American Spanish, following your phone or Android's per-app language. The Spanish is a draft no native speaker has read yet; corrections are welcome in issue #299.
+- **Languages:** English, Norwegian (Bokmål) and Latin American Spanish, following your phone or Android's per-app language. A native speaker has corrected the Spanish's key terms; more corrections are welcome in issue #299.
 - Searchable settings in eleven areas, with Notifications and Privacy & security as areas of their own.
 
 ## Your data and privacy
