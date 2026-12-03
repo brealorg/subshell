@@ -3,7 +3,7 @@
 **An independent Android client for Reddit**, for people who read and moderate a lot.
 No ads, no analytics, no tracking.
 
-**[Download Subshell 1.0.10](https://github.com/brealorg/subshell/releases/tag/v1.0.10)** ·
+**[Download Subshell 1.0.11](https://github.com/brealorg/subshell/releases/tag/v1.0.11)** ·
 [Get started](https://brealorg.github.io/subshell/get-started/) ·
 [Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.brealorg.subshell%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbrealorg%2Fsubshell%22%2C%22author%22%3A%22brealorg%22%2C%22name%22%3A%22subshell%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D) ·
 [Website](https://brealorg.github.io/subshell/) ·
@@ -204,7 +204,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 ## Get started
 
-1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.10).
+1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.11).
    Each release has a `.sha256` checksum and a release record, so a damaged download shows up.
    The checksum sits next to the APK, so it only catches a damaged download. To check that the APK
    is really signed by subshell, compare its signing certificate with this SHA-256 fingerprint:
@@ -222,14 +222,14 @@ Settings › Updates downloads the release APK from GitHub, checks it against th
 published SHA-256 and hands it to Android, which asks you before it installs.
 
 <!-- RELEASETOOL02_WHATS_NEW_START -->
-## What's new in 1.0.10
+## What's new in 1.0.11
 
-A tidier Settings, better tablets, and sensitive pictures that stay covered
+Posts that mention you, feeds that keep their place, and many fixes
 
-- Settings: every row is on the page you would look for it, with new Notifications and Privacy & security areas, and Content filters that look like the rest of Settings.
-- Sensitive media: NSFW and spoiler pictures stay covered in the Compact, List and Grid layouts on every Android version, crossposts included.
-- Tablets and foldables: Settings follows your one- or two-pane choice and keeps its page when you fold or rotate, and the two panes avoid the hinge.
-- Widgets: the Posts widget leaves out what Home leaves out, a widget for a muted community still shows its posts, and the Home header opens Home.
+- Mentions in posts: when someone names you as u/yourname in a post, it shows in Activity and you get a notification. Turn it off under Notifications › Notification types.
+- Feeds keep their place: going from All to Home and back, or picking a feed from the side menu, no longer jumps to the top. Only a tap on the Home tab does.
+- Back from All or Popular follows your gesture, like Back everywhere else.
+- Direct Chat reconnects by itself after a dropped connection, and a reaction is never sent twice.
 
 [All release notes](https://brealorg.github.io/subshell/changelog/)
 <!-- RELEASETOOL02_WHATS_NEW_END -->
