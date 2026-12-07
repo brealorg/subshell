@@ -144,6 +144,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 - **Content filters:** words, communities, users, domains and flair, everywhere or in one community. Nothing changes on Reddit.
 - **Topic filter:** hide communities in Popular and All that say they are about a word you choose (in their title, description or name), with a preview of what it would hide. Communities you joined, and any you mark "Don't hide", stay. Settings › Feeds & content › Content filters › Topics.
+- **Account filter** (off): in Popular and All, hide posts from accounts under a comment karma or account age you choose, over a post karma you choose, or with a hidden profile and little karma; decided before the page is shown, so nothing disappears while you read. It can also fold such comments in threads outside your communities, with a count in the thread and a tap to read one; replies to you stay open. Your communities, people you follow, moderators and admins are always shown. Settings › Feeds & content › Content filters.
 - **Mute a community** for an hour, a day, a week, until a date or for good. Choose whether a direct visit shows posts or only About.
 - **Hide a joined community** from your list without leaving it. Optionally require device unlock before hidden communities show.
 - **NSFW** posts and media are off until you turn them on.
