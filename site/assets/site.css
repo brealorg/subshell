@@ -2923,3 +2923,13 @@ code.fingerprint {
 .feature-accordion a {
   color: var(--md-sys-color-primary);
 }
+
+/* GUIDE01_CLIENT_ID_SHOWN_V1 */
+.guide-shots { margin: 16px 0 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.guide-shots figure { margin: 0; display: grid; gap: 8px; align-content: start; }
+.guide-shots img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--md-sys-color-outline-variant); }
+.guide-shots figcaption { font-size: 13px; opacity: 0.8; text-align: center; }
+@media (max-width: 640px) {
+  .guide-shots { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .guide-shots figure { scroll-snap-align: start; }
+}

@@ -174,7 +174,7 @@
                 Download the <code>Subshell-&lt;version&gt;.apk</code> file from the <a href="https://github.com/brealorg/subshell/releases/latest">latest GitHub release</a> and open it. Android asks you to allow installing apps from your browser or file manager the first time; allow it for that app only.
               </p>
               <p>
-                Using <a href="https://obtainium.imranr.dev/">Obtainium</a>? <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.brealorg.subshell%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbrealorg%2Fsubshell%22%2C%22author%22%3A%22brealorg%22%2C%22name%22%3A%22subshell%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D">Add subshell to Obtainium</a> and it installs each new beta from GitHub for you. The link also turns on pre-releases, so no beta is missed.
+                Using <a href="https://obtainium.imranr.dev/">Obtainium</a>? <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.brealorg.subshell%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbrealorg%2Fsubshell%22%2C%22author%22%3A%22brealorg%22%2C%22name%22%3A%22subshell%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D">Add subshell to Obtainium</a> and it installs each new release from GitHub for you.
               </p>
               <p>
                 Each release also has a <code>.sha256</code> file. To check the download on a computer, compare it with <code>sha256sum Subshell-&lt;version&gt;.apk</code>. The in-app update dialog shows the same checksum.
@@ -196,6 +196,24 @@
               <p>
                 Reddit only lets an app sign you in when it presents a Client ID. subshell does not ship a shared one, so you get your own once, through RedReader's sign-in, and paste it into subshell. The app walks you through the same steps.
               </p>
+              <!-- GUIDE01_CLIENT_ID_SHOWN_V1 -->
+              <div class="guide-shots">
+                <figure>
+                  <img src="/subshell/assets/guide/client-id-1-connect.webp" width="720" height="1440" loading="lazy" decoding="async"
+                       alt="subshell's first screen: Connect subshell to Reddit, with Show me how to get a Client ID and I already have a Client ID.">
+                  <figcaption><strong>1.</strong> On first start, tap <em>Show me how to get a Client ID</em>.</figcaption>
+                </figure>
+                <figure>
+                  <img src="/subshell/assets/guide/client-id-2-example.webp" width="720" height="1440" loading="lazy" decoding="async"
+                       alt="The guide's steps and an example of Reddit's email: App Name RedReader (Release), and App ID, where your Client ID appears.">
+                  <figcaption><strong>2.</strong> Follow the steps. The example shows where App ID is in Reddit's email.</figcaption>
+                </figure>
+                <figure>
+                  <img src="/subshell/assets/guide/client-id-3-paste.webp" width="720" height="1440" loading="lazy" decoding="async"
+                       alt="Paste your Client ID: a Client ID field and a Save Client ID button.">
+                  <figcaption><strong>3.</strong> Paste the App ID value and tap <em>Save Client ID</em>.</figcaption>
+                </figure>
+              </div>
               <ol class="step-list">
                 <li>
                   <strong>Install or open RedReader</strong>
