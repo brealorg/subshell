@@ -2943,3 +2943,23 @@ code.fingerprint {
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
   background: #0f0e13;
 }
+
+/* SHOWCASE01_SWIPE_DISTANCE_CLIP_V1 */
+.showcase-clip {
+  margin: 8px 0 0;
+  max-width: 420px;
+}
+
+.showcase-clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  background: #0f0e13;
+}
+
+.showcase-clip figcaption {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
