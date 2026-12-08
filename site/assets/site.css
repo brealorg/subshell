@@ -2963,3 +2963,61 @@ code.fingerprint {
   font-size: 0.85rem;
   opacity: 0.75;
 }
+
+/* TOUR01_A_CLOSER_LOOK_V1 */
+.tour-section {
+  padding-block: 48px;
+}
+
+.tour-group {
+  margin-top: 40px;
+}
+
+.tour-group h3 {
+  margin: 0 0 4px;
+}
+
+.tour-group > p {
+  margin: 0 0 16px;
+  opacity: 0.8;
+}
+
+.tour-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.tour-row figure {
+  margin: 0;
+}
+
+.tour-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
+}
+
+.tour-row figcaption {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+@media (max-width: 720px) {
+  .tour-row {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
+
+  .tour-row figure {
+    scroll-snap-align: start;
+  }
+}

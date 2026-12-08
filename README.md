@@ -34,6 +34,15 @@ No ads, no analytics, no tracking.
 - **Offline, backup and export:** save your feed, back up to a folder you own, export your Reddit data
 - **No ads, no analytics, no crash reporting.** Open source, GPL-3.0-or-later
 
+**Your colours:** wallpaper colours, or one of nine colours in five styles, in light, dark or pure black.
+
+<p align="center">
+  <img src="site/assets/tour/theme-wallpaper.webp" alt="r/space in the phone's wallpaper colours." width="160">
+  <img src="site/assets/tour/theme-light-orange.webp" alt="r/space in the light theme with orange." width="160">
+  <img src="site/assets/tour/theme-black-green.webp" alt="r/space in pure black with green." width="160">
+  <img src="site/assets/tour/theme-dark-purple-vibrant.webp" alt="r/space in the dark theme with purple in the Vibrant style." width="160">
+</p>
+
 **Account filter** (new in 1.0.12, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
 
 <p align="center">

@@ -630,13 +630,17 @@
             role="tabpanel"
             aria-labelledby="showcase-tab-1">
             <figure class="showcase-shot">
-              <img
-                src="/subshell/assets/screenshots/viewer.webp"
-                alt="The full-screen image viewer with share and save."
-                width="921"
-                height="2048"
-                loading="lazy"
-                decoding="async">
+              <!-- SHOWCASE01_VIDEO_PLAYBACK_CLIP_V1 -->
+              <video
+                autoplay muted loop playsinline
+                preload="metadata"
+                width="540"
+                height="1200"
+                poster="/subshell/assets/media/video-playback-poster.webp"
+                aria-label="A Reddit video plays muted in the feed, opens full screen, shows its playback options, and Back returns to the feed.">
+                <source src="/subshell/assets/media/video-playback.mp4" type="video/mp4">
+                <source src="/subshell/assets/media/video-playback.webm" type="video/webm">
+              </video>
             </figure>
 
             <div class="showcase-copy">
@@ -907,6 +911,115 @@
   </details>
 </div>
 <!-- FEATURES_SITE_END -->
+      </div>
+    </section>
+
+    <!-- TOUR01_A_CLOSER_LOOK_V1: pictures of what the feature list says, taken from the app -->
+    <section class="tour-section" id="tour">
+      <div class="shell">
+        <header class="section-header">
+          <p class="eyebrow">A closer look</p>
+          <h2>See it before you install it.</h2>
+          <p>Real captures from subshell on a Pixel, in public communities.</p>
+        </header>
+        <div class="tour-group">
+          <h3>Your colours</h3>
+          <p>Wallpaper colours, or one of nine colours in five styles, in light, dark or pure black.</p>
+          <div class="tour-row">
+            <figure>
+              <img src="/subshell/assets/tour/theme-wallpaper.webp" alt="r/space in the phone&#x27;s wallpaper colours." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Wallpaper colours</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/theme-light-orange.webp" alt="r/space in the light theme with orange." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Light, orange</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/theme-black-green.webp" alt="r/space in pure black with green." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Black, green</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/theme-dark-purple-vibrant.webp" alt="r/space in the dark theme with purple in the Vibrant style." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Dark, purple, Vibrant</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="tour-group">
+          <h3>Four layouts</h3>
+          <p>Switch from the button above any feed; List can put the thumbnail on either side.</p>
+          <div class="tour-row">
+            <figure>
+              <img src="/subshell/assets/tour/layout-large.webp" alt="r/space in the Large layout: big cards with the full picture." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Large</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/layout-compact.webp" alt="r/space in the Compact layout: smaller cards, more posts per screen." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Compact</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/layout-list.webp" alt="r/space in the List layout: one line of text with a thumbnail." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>List</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/layout-grid.webp" alt="r/space in the Grid layout: two columns of tiles." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Grid</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="tour-group">
+          <h3>Threads and video</h3>
+          <p>What is new since your last visit stands out, and every video has its options one tap away.</p>
+          <div class="tour-row">
+            <figure>
+              <img src="/subshell/assets/tour/new-comments.webp" alt="A thread saying 19 new, with NEW on each comment since the last visit." width="921" height="1407" loading="lazy" decoding="async">
+              <figcaption>New comments since your last visit</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/video-options.webp" alt="Playback options for a video: share, download, quality, audio and speed." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Playback options</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="tour-group">
+          <h3>Write and keep notes</h3>
+          <p>A composer that shows formatting as you type, and notes on people that only you see.</p>
+          <div class="tour-row">
+            <figure>
+              <img src="/subshell/assets/tour/composer-edit.webp" alt="The post composer with bold and italic shown while typing." width="921" height="1631" loading="lazy" decoding="async">
+              <figcaption>Formatting as you type</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/composer-preview.webp" alt="The same post in preview, as Reddit will show it." width="921" height="1631" loading="lazy" decoding="async">
+              <figcaption>Preview</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/private-note-profile.webp" alt="The profile of u/nasa with a blue tag reading Space agency and a private note under it." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>A private note on a profile</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/private-note-dialog.webp" alt="The private note dialog: a tag, a colour and a note, never sent to Reddit." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Never sent to Reddit</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="tour-group">
+          <h3>Control what you see</h3>
+          <p>Mute a community for a while, or keep new and low-karma accounts out of All and Popular.</p>
+          <div class="tour-row">
+            <figure>
+              <img src="/subshell/assets/tour/../screenshots/account-filter-settings.webp" alt="Content filters: the account filter with its limits." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Account filter</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/../screenshots/account-filter-thread.webp" alt="A thread with comments folded by the account filter." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Folded comments</figcaption>
+            </figure>
+            <figure>
+              <img src="/subshell/assets/tour/mute-community.webp" alt="Mute r/space: for 1 hour, 8 hours, 24 hours, 3 days, 1 week, until a date, or indefinitely." width="921" height="2048" loading="lazy" decoding="async">
+              <figcaption>Mute for a while</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
