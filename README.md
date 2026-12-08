@@ -12,7 +12,7 @@ No ads, no analytics, no tracking.
 
 <p align="center">
   <img src="site/assets/screenshots/home.webp"
-       alt="subshell Home feed with a photo gallery post from r/norway."
+       alt="subshell Home feed with a photo post from r/cotondetulear."
        width="200">
   <img src="site/assets/screenshots/post.webp"
        alt="An open post with its comments, sort and comment box."
