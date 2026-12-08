@@ -60,7 +60,7 @@
       );
       toggle.title =
         "This browser does not expose a usable device accent colour. " +
-        "Subshell colours are used instead.";
+        "subshell colours are used instead.";
 
       return false;
     }
@@ -81,12 +81,12 @@
     toggle.setAttribute(
       "aria-label",
       enabled
-        ? "Use Subshell colour"
+        ? "Use subshell colour"
         : "Use dynamic device colour"
     );
 
     toggle.title = enabled
-      ? "Dynamic colour is on. Click to use Subshell orange."
+      ? "Dynamic colour is on. Click to use subshell orange."
       : "Use your device accent colour where supported.";
   }
 
@@ -568,5 +568,218 @@
     document.addEventListener("DOMContentLoaded", initShowcase, { once: true });
   } else {
     initShowcase();
+  }
+})();
+
+
+/*
+ * SITEREVIEW01_CLIPS_PLAY_ONLY_IN_VIEW_V1 (site review 2026-12-08): the clips
+ * carry controls and no autoplay in the markup, so without this script, or with
+ * reduced motion asked for, nothing moves by itself and nothing is downloaded
+ * until the reader presses play. Otherwise a clip plays while at least half of
+ * it is on screen, pauses below that, and has its own pause button
+ * (WCAG 2.2.2). A clip the reader paused, with either button, stays paused.
+ * If the browser refuses to play without a tap, the clip gets its native
+ * controls back and this script leaves it alone.
+ */
+(() => {
+  "use strict";
+
+  const PAUSE_PATH = "M7 5h3.5v14H7zM13.5 5H17v14h-3.5z";
+  const PLAY_PATH = "M8 5.5v13l10.5-6.5z";
+  const SHOWN_RATIO = 0.5;
+
+  function initClips() {
+    const clips = Array.from(document.querySelectorAll("video[data-clip]"));
+    if (clips.length === 0) {
+      return;
+    }
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      return;
+    }
+
+    const pausedByReader = new WeakSet();
+    const pausedByScript = new WeakSet();
+    const shown = new WeakSet();
+    const buttons = new WeakMap();
+    let observer = null;
+
+    function handBack(video) {
+      // The browser wants a tap: native controls, no overlay, no more autoplay.
+      observer.unobserve(video);
+      video.controls = true;
+      const button = buttons.get(video);
+      if (button) {
+        button.remove();
+      }
+    }
+
+    function start(video) {
+      const playing = video.play();
+      if (playing && typeof playing.catch === "function") {
+        playing.catch((error) => {
+          // AbortError is a pause() before the first frame (scrolled past): not a refusal.
+          if (error && error.name === "AbortError") {
+            return;
+          }
+          handBack(video);
+        });
+      }
+    }
+
+    function stop(video) {
+      if (!video.paused) {
+        pausedByScript.add(video);
+        video.pause();
+      }
+    }
+
+    observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        const video = entry.target;
+        if (entry.intersectionRatio >= SHOWN_RATIO) {
+          shown.add(video);
+          if (!pausedByReader.has(video)) {
+            start(video);
+          }
+        } else {
+          shown.delete(video);
+          stop(video);
+        }
+      });
+    }, { threshold: [0, SHOWN_RATIO] });
+
+    clips.forEach((video) => {
+      const frame = document.createElement("div");
+      frame.className = "clip-frame";
+      video.parentNode.insertBefore(frame, video);
+      frame.appendChild(video);
+
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "clip-toggle";
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24");
+      svg.setAttribute("aria-hidden", "true");
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("fill", "currentColor");
+      svg.appendChild(path);
+      button.appendChild(svg);
+      frame.appendChild(button);
+      buttons.set(video, button);
+
+      function render() {
+        const playing = !video.paused;
+        path.setAttribute("d", playing ? PAUSE_PATH : PLAY_PATH);
+        button.setAttribute("aria-label", playing ? "Pause clip" : "Play clip");
+        button.title = playing ? "Pause" : "Play";
+      }
+
+      button.addEventListener("click", () => {
+        if (video.paused) {
+          start(video);
+        } else {
+          video.pause();
+        }
+      });
+      video.addEventListener("play", () => {
+        pausedByReader.delete(video);
+        render();
+      });
+      video.addEventListener("pause", () => {
+        if (pausedByScript.has(video)) {
+          pausedByScript.delete(video);
+        } else if (shown.has(video)) {
+          // Paused while on screen, by the overlay or the native controls.
+          pausedByReader.add(video);
+        }
+        render();
+      });
+
+      video.controls = false;
+      render();
+      observer.observe(video);
+    });
+  }
+
+  /*
+   * SITEREVIEW01_OLDER_RELEASES_ARE_FOLDED_V1: the release tooling writes every
+   * release on the What's new page; past the newest three they are folded
+   * behind one button here, so the page is not 24 000 px on a phone. Where the
+   * browser knows hidden="until-found", find in page still reaches them and
+   * opens them; a link to an older release (#v1.0.5) opens them everywhere.
+   */
+  const SHOWN_RELEASES = 3;
+
+  function initReleaseFold() {
+    const entries = Array.from(document.querySelectorAll(".release-entry"));
+    const older = entries.slice(SHOWN_RELEASES);
+    if (older.length === 0) {
+      return;
+    }
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "button button-tonal release-fold";
+    button.textContent = `Show ${older.length} older releases`;
+    entries[SHOWN_RELEASES - 1].after(button);
+
+    function open() {
+      older.forEach((entry) => {
+        entry.removeAttribute("hidden");
+      });
+      button.remove();
+    }
+
+    function hashTarget() {
+      try {
+        return decodeURIComponent(window.location.hash.slice(1));
+      } catch (_) {
+        return "";
+      }
+    }
+
+    function openForHash() {
+      const id = hashTarget();
+      const target = id ? older.find((entry) => entry.id === id) : null;
+      if (target) {
+        open();
+        target.scrollIntoView();
+      }
+    }
+
+    // Where "until-found" is not known it would read as plain hidden in the
+    // browser but not in this page's CSS, so those browsers get plain hidden.
+    const untilFound = "onbeforematch" in document.body;
+    older.forEach((entry) => {
+      if (untilFound) {
+        entry.setAttribute("hidden", "until-found");
+        entry.addEventListener("beforematch", open);
+      } else {
+        entry.hidden = true;
+      }
+    });
+    button.addEventListener("click", () => {
+      open();
+      const heading = older[0].querySelector("h2");
+      if (heading) {
+        heading.setAttribute("tabindex", "-1");
+        heading.focus();
+      }
+    });
+    window.addEventListener("hashchange", openForHash);
+    openForHash();
+  }
+
+  function init() {
+    initClips();
+    initReleaseFold();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init, { once: true });
+  } else {
+    init();
   }
 })();

@@ -3001,6 +3001,15 @@ code.fingerprint {
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
 }
 
+/* SITEREVIEW01_THE_WIDGET_IS_AT_PHONE_SCALE_V1: the widget is 573 of the
+   phone's 1080 pixels wide, so it shows at the same scale as the screen
+   captures beside it; its own picture carries its rounded corners. */
+.tour-row .tour-widget img {
+  width: 53%;
+  border-radius: 0;
+  box-shadow: none;
+}
+
 .tour-row figcaption {
   margin-top: 6px;
   font-size: 0.85rem;
@@ -3020,4 +3029,70 @@ code.fingerprint {
   .tour-row figure {
     scroll-snap-align: start;
   }
+}
+
+/* SITEREVIEW01_CLIPS_PLAY_ONLY_IN_VIEW_V1 */
+.clip-frame {
+  position: relative;
+}
+
+.clip-toggle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  width: 40px;
+  height: 40px;
+  padding: 0;
+
+  border: 0;
+  border-radius: var(--shape-full);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgb(0 0 0 / 0.55);
+  color: #fff;
+
+  cursor: pointer;
+}
+
+.clip-toggle svg {
+  width: 22px;
+  height: 22px;
+}
+
+.clip-toggle:hover {
+  background: rgb(0 0 0 / 0.7);
+}
+
+.clip-toggle:focus-visible {
+  outline: 3px solid var(--md-sys-color-primary);
+  outline-offset: 3px;
+}
+
+/* SITEREVIEW01_OLDER_RELEASES_ARE_FOLDED_V1 */
+/* "until-found" keeps the entry reachable by find in page; plain hidden
+   must win over .info-content section's display: grid. */
+.release-entry[hidden]:not([hidden="until-found"]) {
+  display: none;
+}
+
+/* Hidden until found, an entry keeps a box; out of the grid it takes no row,
+   gap or rule line until it is opened. */
+.release-entry[hidden="until-found"] {
+  position: absolute;
+  padding: 0;
+  border: 0;
+}
+
+.release-fold {
+  margin-top: 28px;
+  width: fit-content;
+
+  font: inherit;
+  font-weight: 650;
+
+  cursor: pointer;
 }

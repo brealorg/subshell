@@ -33,6 +33,17 @@
 
   <link rel="canonical" href="https://brealorg.github.io/subshell/privacy/">
 
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="subshell for Reddit">
+  <meta property="og:title" content="Privacy — subshell for Reddit">
+  <meta property="og:description" content="How the subshell app and website handle data.">
+  <meta property="og:url" content="https://brealorg.github.io/subshell/privacy/">
+  <meta property="og:image" content="https://brealorg.github.io/subshell/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="subshell, an independent Android client for Reddit, with two screenshots of the app.">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link
     rel="icon"
     type="image/svg+xml"
@@ -153,7 +164,7 @@
             </p>
 
             <div class="info-meta">
-              <span>Effective 1 November 2026</span>
+              <span>Effective 8 December 2026</span>
               <span>Android + website</span>
             </div>
           </header>
@@ -190,20 +201,28 @@
             <section>
               <h2>Background work</h2>
               <p>
-                While you are signed in and notifications are on, subshell checks Reddit's inbox about every 15 minutes to show notifications. It never marks anything as read in the background. The update check runs about twice a day. Both need a network connection and can be stopped by turning the feature off.
+                Everything subshell does in the background goes to Reddit, except the update check, and needs a network connection:
+              </p>
+              <ul>
+                <li><strong>Inbox</strong>: while you are signed in and Inbox notifications are on, subshell checks your Reddit inbox about every 15 minutes. With <em>Mentions in posts</em> on, the same check searches Reddit's posts for <em>u/yourname</em>, because Reddit's inbox only lists mentions in comments. Nothing is marked as read in the background.</li>
+                <li><strong>Communities you watch</strong>: while you get new-post notifications for a community, subshell asks Reddit for its newest posts about every 15 minutes and lists what arrived in Inbox › Activity.</li>
+                <li><strong>Updates</strong>: about twice a day, as described above.</li>
+              </ul>
+              <p>
+                Each of these checks stops when you turn its feature off. Work you start yourself can also finish in the background: saving posts for offline, exporting your Reddit data, and a reply you send from a notification. Widgets show what the app has already stored and ask nothing of Reddit themselves.
               </p>
 
             </section>
             <section>
               <h2>Permissions</h2>
               <p>
-                Notifications, to show inbox and update notices. <em>Install unknown apps</em>, asked once when you first tap <em>Update</em>, so Android lets subshell hand over its own update. Biometrics, only if you turn on the app lock. Storage, only on Android 8 and 9, asked when you first save an image to Downloads.
+                Notifications, to show inbox, mention, new-post and update notices. <em>Install unknown apps</em>, asked once when you first tap <em>Update</em>, so Android lets subshell hand over its own update. Biometrics, only if you turn on the app lock. Storage, only on Android 8 and 9, asked when you first save an image to Downloads.
               </p>
             </section>
             <section>
               <h2>On your device</h2>
               <p>
-                For speed and offline reading the app keeps Reddit content, account details and settings in app-private storage. Diagnostics keep a local history of app events; a report is only created and shared when you choose to, and it contains no screenshots, typed text or Reddit content. Images you save go to <em>Download/subshell</em>. <em>Export your Reddit data</em> writes a ZIP there too; it holds your private messages, so treat it like them. Posts saved for offline stay in app-private storage until you clear them in Settings.
+                For speed and offline reading the app keeps Reddit content, account details and settings in app-private storage. Diagnostics keep a local history of app events; a report is only created and shared when you choose to, and it contains no screenshots, typed text or Reddit content. Images you save go to <em>Download/subshell</em>. <em>Export your Reddit data</em> writes a ZIP there too; it holds your private messages, so treat it like them. Posts saved for offline stay in app-private storage until you clear them in Settings. With the account filter on, subshell asks Reddit for the karma and account age of the authors on each page of All and Popular, and of commenters in threads outside your communities when <em>Also in comment sections</em> is on; with <em>Hide hidden profiles with little karma</em> on, it also reads one comment from some of those authors' profiles. The answers are kept for a day in encrypted no-backup storage and never leave the device.
               </p>
               <p>
                 App lock, when you turn it on, uses Android's biometric or screen-lock prompt. subshell never sees your fingerprint, face or PIN.

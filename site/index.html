@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-tuy2unxRnzzqzTULz7jZVmpS82YPKjrP8NFSciU3Byw='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-tuy2unxRnzzqzTULz7jZVmpS82YPKjrP8NFSciU3Byw='; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 
   <meta
     name="viewport"
@@ -41,7 +41,10 @@
   <meta property="og:title" content="subshell for Reddit — independent Android Reddit client">
   <meta property="og:description" content="subshell is an independent Android client for Reddit with a Material 3 interface: feeds, media, inbox, Direct Chat, moderation tools, filters and backups you own.">
   <meta property="og:url" content="https://brealorg.github.io/subshell/">
-  <meta property="og:image" content="https://brealorg.github.io/subshell/assets/screenshots/home.webp">
+  <meta property="og:image" content="https://brealorg.github.io/subshell/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="subshell, an independent Android client for Reddit, with two screenshots of the app.">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
@@ -237,7 +240,7 @@
                 <span
                   id="gallery-counter"
                   aria-live="polite">
-                  1 / 7
+                  1 / 5
                 </span>
 
                 <button
@@ -270,7 +273,7 @@
                 class="gallery-track"
                 id="gallery-track"
                 tabindex="0"
-                aria-label="Subshell screenshots">
+                aria-label="subshell screenshots">
 
                 <!-- PUBLIC01C8_REAL_SCREENSHOTS_V1 -->
 
@@ -351,61 +354,11 @@
 
                 <figure
                   class="gallery-slide"
-                  data-gallery-title="Viewer">
-                  <button
-                    class="gallery-open"
-                    type="button"
-                    data-gallery-index="3"
-                    aria-label="Open Viewer screenshot fullscreen">
-
-                    <div class="gallery-shot gallery-shot-image">
-                      <img
-                        src="/subshell/assets/screenshots/viewer.webp"
-                        alt="The full-screen image viewer with share and save."
-                        width="921"
-                        height="2048"
-                        loading="lazy"
-                        decoding="async">
-                    </div>
-                  </button>
-
-                  <figcaption>
-                    Viewer
-                  </figcaption>
-                </figure>
-
-                <figure
-                  class="gallery-slide"
-                  data-gallery-title="Community">
-                  <button
-                    class="gallery-open"
-                    type="button"
-                    data-gallery-index="4"
-                    aria-label="Open Community screenshot fullscreen">
-
-                    <div class="gallery-shot gallery-shot-image">
-                      <img
-                        src="/subshell/assets/screenshots/community.webp"
-                        alt="The r/space community page with its banner, description and sort menu."
-                        width="921"
-                        height="2048"
-                        loading="lazy"
-                        decoding="async">
-                    </div>
-                  </button>
-
-                  <figcaption>
-                    Community
-                  </figcaption>
-                </figure>
-
-                <figure
-                  class="gallery-slide"
                   data-gallery-title="Mod tools">
                   <button
                     class="gallery-open"
                     type="button"
-                    data-gallery-index="5"
+                    data-gallery-index="3"
                     aria-label="Open Mod tools screenshot fullscreen">
 
                     <div class="gallery-shot gallery-shot-image">
@@ -430,7 +383,7 @@
                   <button
                     class="gallery-open"
                     type="button"
-                    data-gallery-index="6"
+                    data-gallery-index="4"
                     aria-label="Open Communities screenshot fullscreen">
 
                     <div class="gallery-shot gallery-shot-image">
@@ -446,31 +399,6 @@
 
                   <figcaption>
                     Communities
-                  </figcaption>
-                </figure>
-
-                <figure
-                  class="gallery-slide"
-                  data-gallery-title="Settings">
-                  <button
-                    class="gallery-open"
-                    type="button"
-                    data-gallery-index="7"
-                    aria-label="Open Settings screenshot fullscreen">
-
-                    <div class="gallery-shot gallery-shot-image">
-                      <img
-                        src="/subshell/assets/screenshots/settings.webp"
-                        alt="Settings, searchable and grouped by area."
-                        width="921"
-                        height="2048"
-                        loading="lazy"
-                        decoding="async">
-                    </div>
-                  </button>
-
-                  <figcaption>
-                    Settings
                   </figcaption>
                 </figure>
 
@@ -510,27 +438,12 @@
               <button
                 type="button"
                 data-gallery-go="3"
-                aria-label="Go to Viewer screenshot"></button>
-
-              <button
-                type="button"
-                data-gallery-go="4"
-                aria-label="Go to Community screenshot"></button>
-
-              <button
-                type="button"
-                data-gallery-go="5"
                 aria-label="Go to Mod tools screenshot"></button>
 
               <button
                 type="button"
-                data-gallery-go="6"
+                data-gallery-go="4"
                 aria-label="Go to Communities screenshot"></button>
-
-              <button
-                type="button"
-                data-gallery-go="7"
-                aria-label="Go to Settings screenshot"></button>
 
             </div>
           </div>
@@ -602,8 +515,9 @@
             <!-- SHOWCASE01_KEEPS_YOUR_PLACE_CLIP_V1 -->
             <figure class="showcase-shot">
               <video
-                autoplay muted loop playsinline
-                preload="metadata"
+                muted loop playsinline controls
+                preload="none"
+                data-clip
                 width="540"
                 height="1200"
                 poster="/subshell/assets/media/keeps-your-place-poster.webp"
@@ -632,8 +546,9 @@
             <figure class="showcase-shot">
               <!-- SHOWCASE01_VIDEO_PLAYBACK_CLIP_V1 -->
               <video
-                autoplay muted loop playsinline
-                preload="metadata"
+                muted loop playsinline controls
+                preload="none"
+                data-clip
                 width="540"
                 height="1200"
                 poster="/subshell/assets/media/video-playback-poster.webp"
@@ -707,8 +622,9 @@
               <!-- SHOWCASE01_SWIPE_DISTANCE_CLIP_V1 -->
               <figure class="showcase-clip">
                 <video
-                  autoplay muted loop playsinline
-                  preload="metadata"
+                  muted loop playsinline controls
+                  preload="none"
+                  data-clip
                   width="540"
                   height="238"
                   poster="/subshell/assets/media/swipe-distance-poster.webp"
@@ -985,11 +901,11 @@
           <p>A composer that shows formatting as you type, and notes on people that only you see.</p>
           <div class="tour-row">
             <figure>
-              <img src="/subshell/assets/tour/composer-edit.webp" alt="The post composer with bold and italic shown while typing." width="921" height="1631" loading="lazy" decoding="async">
+              <img src="/subshell/assets/tour/composer-edit.webp" alt="The post composer with bold and italic shown while typing." width="921" height="1301" loading="lazy" decoding="async">
               <figcaption>Formatting as you type</figcaption>
             </figure>
             <figure>
-              <img src="/subshell/assets/tour/composer-preview.webp" alt="The same post in preview, as Reddit will show it." width="921" height="1631" loading="lazy" decoding="async">
+              <img src="/subshell/assets/tour/composer-preview.webp" alt="The same post in preview, as Reddit will show it." width="921" height="1301" loading="lazy" decoding="async">
               <figcaption>Preview</figcaption>
             </figure>
             <figure>
@@ -1028,7 +944,7 @@
               <img src="/subshell/assets/tour/activity-new-posts.webp" alt="Inbox › Activity with a row reading 2 new posts in r/mildlyinteresting and the newest titles." width="921" height="588" loading="lazy" decoding="async">
               <figcaption>New posts in Activity</figcaption>
             </figure>
-            <figure>
+            <figure class="tour-widget">
               <img src="/subshell/assets/tour/widget-posts.webp" alt="The Posts widget on a home screen, showing posts from r/space with their points and comments." width="573" height="797" loading="lazy" decoding="async">
               <figcaption>Posts widget</figcaption>
             </figure>
@@ -1092,7 +1008,7 @@
 
             <div>
               <h2>
-                Subshell 1.0.12 is available.
+                subshell 1.0.12 is available.
               </h2>
 
               <p>

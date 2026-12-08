@@ -131,6 +131,10 @@ jobs:
               first_script = text.find("<script")
               if first_script != -1 and text.index("Content-Security-Policy") > first_script:
                   raise SystemExit(f"{path}: CSP meta must come before the first script")
+              # SITEREVIEW01_A_PAGE_WITH_VIDEO_ALLOWS_ITS_MEDIA_V1: without
+              # media-src, default-src 'none' blocked every clip (2026-12-08).
+              if "<video" in text and "media-src 'self'" not in policy:
+                  raise SystemExit(f"{path}: a page with video needs media-src 'self' in its CSP")
               for script in re.findall(r"<script>(.*?)</script>", text, re.S):
                   digest = base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()
                   if f"'sha256-{digest}'" not in policy:
