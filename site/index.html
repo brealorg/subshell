@@ -575,6 +575,13 @@
             aria-controls="showcase-slide-3"
             aria-selected="false"
             data-showcase-go="3">Settings</button>
+          <button
+            type="button"
+            role="tab"
+            id="showcase-tab-4"
+            aria-controls="showcase-slide-4"
+            aria-selected="false"
+            data-showcase-go="4">Filters</button>
         </div>
 
         <div class="gallery-shell showcase-shell">
@@ -592,14 +599,18 @@
             id="showcase-slide-0"
             role="tabpanel"
             aria-labelledby="showcase-tab-0">
+            <!-- SHOWCASE01_KEEPS_YOUR_PLACE_CLIP_V1 -->
             <figure class="showcase-shot">
-              <img
-                src="/subshell/assets/screenshots/post.webp"
-                alt="An open post with its comments, sort and comment box."
-                width="921"
-                height="2048"
-                loading="eager"
-                decoding="async">
+              <video
+                autoplay muted loop playsinline
+                preload="metadata"
+                width="540"
+                height="1200"
+                poster="/subshell/assets/media/keeps-your-place-poster.webp"
+                aria-label="In r/space a post is opened, its comments are scrolled, and Back returns to the same place in the feed.">
+                <source src="/subshell/assets/media/keeps-your-place.webm" type="video/webm">
+                <source src="/subshell/assets/media/keeps-your-place.mp4" type="video/mp4">
+              </video>
             </figure>
 
             <div class="showcase-copy">
@@ -687,6 +698,33 @@
                 <li>Left- or right-handed controls and navigation</li>
                 <li>Backups to a folder you own, and an optional app lock</li>
                 <li>No ads, no analytics, no crash reporting</li>
+              </ul>
+            </div>
+          </article>
+          <!-- SHOWCASE01_ACCOUNT_FILTER_SLIDE_V1 -->
+          <article
+            class="showcase-slide"
+            id="showcase-slide-4"
+            role="tabpanel"
+            aria-labelledby="showcase-tab-4">
+            <figure class="showcase-shot">
+              <img
+                src="/subshell/assets/screenshots/account-filter-feed.webp"
+                alt="All, with a row at the top saying 2 posts hidden by your filters, and a Show button."
+                width="921"
+                height="2048"
+                loading="lazy"
+                decoding="async">
+            </figure>
+
+            <div class="showcase-copy">
+              <h3>See less of what you don't want.</h3>
+              <p>Filter by words, communities, users, domains, flair and topics, and keep new or low-karma accounts out of All and Popular.</p>
+              <ul>
+                <li>Account filter by comment karma, account age and post karma (off by default)</li>
+                <li>Optionally folds their comments in threads outside your communities</li>
+                <li>A row says how many posts were hidden, with a way to show them</li>
+                <li>Your communities, people you follow and moderators are always shown</li>
               </ul>
             </div>
           </article>

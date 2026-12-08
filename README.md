@@ -34,6 +34,20 @@ No ads, no analytics, no tracking.
 - **Offline, backup and export:** save your feed, back up to a folder you own, export your Reddit data
 - **No ads, no analytics, no crash reporting.** Open source, GPL-3.0-or-later
 
+**Account filter** (new in 1.0.12, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
+
+<p align="center">
+  <img src="site/assets/screenshots/account-filter-settings.webp"
+       alt="Content filters: Filter accounts in All and Popular, with minimum comment karma, minimum account age, maximum post karma, hidden profiles and comment sections."
+       width="200">
+  <img src="site/assets/screenshots/account-filter-feed.webp"
+       alt="All, with a row at the top saying 2 posts hidden by your filters, and a Show button."
+       width="200">
+  <img src="site/assets/screenshots/account-filter-thread.webp"
+       alt="A thread saying 4 folded by your account filter, with one comment folded: Hidden by your account filter, 7 hidden."
+       width="200">
+</p>
+
 You need your own Reddit Client ID once (see below). Android 8.0 or newer.
 
 **[Everything it does, and what it does not →](#everything-it-does)**
