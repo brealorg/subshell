@@ -77,6 +77,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 - **Unread markers** on posts you have not opened. Hide posts you have read, or forget what counts as read.
 - **Pinned posts** as cards or a compact row. A row saying how many posts your filters hid, with a way to show them (off). A scroll indicator on feeds and threads (off).
 - **Save for offline:** the top 50 posts of your feed with their comment threads and images. Not video.
+- **Offline every night (next release) (off):** choose up to ten feeds (Home, Popular, All, your custom feeds and communities) and they are saved every night on Wi-Fi while the phone charges, with comments and images. Without a connection the feed shows what was saved and when. You decide how long posts are kept, from a day to a month, see the space used, and can remove it all at once. Settings › Media & links › Offline reading.
 - **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction (off). The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures.
 - **Flair:** tap a post's flair to search that flair in the community, newest first.
 - **Long web addresses are shown short** in posts, comments and on a link post's card (host and the start of the path), and a long press on a link gives Share, Copy, Open in browser and Copy original link. The post keeps the whole address.
