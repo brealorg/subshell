@@ -75,10 +75,10 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 - **Your place is kept.** A feed stays where it was when you open a post and go back, per account, and when you switch to another feed and come back; only a tap on the Home tab takes Home to the top. Resume where you left off after the app was closed (off), either as you left it or by loading new posts and finding your place within four pages.
 - **No "load more" buttons.** Pages and replies load as you scroll.
 - **Unread markers** on posts you have not opened. Hide posts you have read, or forget what counts as read.
-- **Pinned posts** as cards or a compact row. A row saying how many posts your filters hid, with a way to show them (off). A scroll indicator on feeds and threads (off).
+- **Pinned posts** as cards or a compact row. A row saying how many posts your filters hid, with a way to show them. A scroll indicator on feeds and threads.
 - **Save for offline:** the top 50 posts of your feed with their comment threads and images. Not video.
 - **Offline every night (off):** choose up to ten feeds (Home, Popular, All, your custom feeds and communities) and they are saved every night on Wi-Fi while the phone charges, with comments and images. Without a connection the feed shows what was saved and when. You decide how long posts are kept, from a day to a month, see the space used, and can remove it all at once. Settings › Media & links › Offline reading.
-- **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction (off). The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures.
+- **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction. The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures.
 - **Flair:** tap a post's flair to search that flair in the community, newest first.
 - **Long web addresses are shown short** in posts, comments and on a link post's card (host and the start of the path), and a long press on a link gives Share, Copy, Open in browser and Copy original link. The post keeps the whole address.
 - **Copy…** in a post's or comment's menu: copy the text, select part of it, copy the Reddit link, or pick one of the web links in it.
@@ -107,7 +107,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 - **Search** posts, communities and people from one field: all of Reddit or just the current community. Sort and time range. Recent searches.
 - **Paste a Reddit link** to open it in the app. Links to reddit.com and redd.it open in the app: posts, comments, communities, users, searches, wiki pages and custom feeds.
-- **Saved searches:** up to 50 per account (off).
+- **Saved searches:** up to 50 per account.
 - **Language filter** for search and discovery: results in languages you did not pick are hidden, decided on the device (Android 10+, off).
 - **Communities:** join, leave, favourite; About, rules, moderators and a read-only wiki (pages show when they were last edited; a page only in Reddit's new Wiki opens on reddit.com; config pages read as text); your own flair; quarantined communities you can opt in to.
 - **Profiles** with posts and comments; block and unblock. Your own library: saved, upvoted, downvoted, hidden, drafts.
