@@ -3004,6 +3004,15 @@ code.fingerprint {
 /* SITEREVIEW01_THE_WIDGET_IS_AT_PHONE_SCALE_V1: the widget is 573 of the
    phone's 1080 pixels wide, so it shows at the same scale as the screen
    captures beside it; its own picture carries its rounded corners. */
+/* SITE113_LIVE_COMMENTS_CLIP_V1: a clip sits in a tour row like a capture. */
+.tour-row video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
+}
+
 .tour-row .tour-widget img {
   width: 53%;
   border-radius: 0;
