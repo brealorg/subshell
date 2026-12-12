@@ -3,7 +3,7 @@
 **An independent Android client for Reddit**, for people who read and moderate a lot.
 No ads, no analytics, no tracking.
 
-**[Download Subshell 1.0.12](https://github.com/brealorg/subshell/releases/tag/v1.0.12)** ·
+**[Download Subshell 1.0.13](https://github.com/brealorg/subshell/releases/tag/v1.0.13)** ·
 [Get started](https://brealorg.github.io/subshell/get-started/) ·
 [Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.brealorg.subshell%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbrealorg%2Fsubshell%22%2C%22author%22%3A%22brealorg%22%2C%22name%22%3A%22subshell%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D) ·
 [Website](https://brealorg.github.io/subshell/) ·
@@ -43,7 +43,7 @@ No ads, no analytics, no tracking.
   <img src="site/assets/tour/theme-dark-purple-vibrant.webp" alt="r/space in the dark theme with purple in the Vibrant style." width="160">
 </p>
 
-**Account filter** (new in 1.0.12, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
+**Account filter** (new in 1.0.13, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
 
 <p align="center">
   <img src="site/assets/screenshots/account-filter-settings.webp"
@@ -232,7 +232,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 ## Get started
 
-1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.12).
+1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.13).
    Each release has a `.sha256` checksum and a release record, so a damaged download shows up.
    The checksum sits next to the APK, so it only catches a damaged download. To check that the APK
    is really signed by subshell, compare its signing certificate with this SHA-256 fingerprint:
@@ -250,14 +250,14 @@ Settings › Updates downloads the release APK from GitHub, checks it against th
 published SHA-256 and hands it to Android, which asks you before it installs.
 
 <!-- RELEASETOOL02_WHATS_NEW_START -->
-## What's new in 1.0.12
+## What's new in 1.0.13
 
-An account filter for All and Popular, a security round, and safer swipes
+A searchable saved library, follow a post, and feeds saved for offline reading
 
-- Account filter: hides posts in All and Popular from new or low-karma accounts, and can fold their comments outside your communities. Off by default; see Settings › Content filters.
-- Safer swipes: only the distance you swipe runs a vote, so a quick flick meant as a scroll no longer votes.
-- A security round: widgets, notifications, shortcuts, sign-in and updates act only on what Subshell asked for, cached data is bound to its account, and signing out cleans up.
-- Updates are checked before they install: the same app, a newer version and the same signer.
+- Saved library: search everything you saved, sort it into folders, and filter by posts, comments or community. You › Library › Saved.
+- Saved items and folders can go into a backup (off by default, in Backup & restore). A restore never removes anything you saved.
+- Follow a post from its menu: a notification and an Activity row when new comments come in. Your list is under You › Library › Following.
+- Live, last in a thread's sort menu: new comments come in by themselves while you read.
 
 [All release notes](https://brealorg.github.io/subshell/changelog/)
 <!-- RELEASETOOL02_WHATS_NEW_END -->
