@@ -17,7 +17,7 @@ New here? The [README](README.md) has the short version.
 - **Save for offline:** the top 50 posts of your feed with their comment threads and images. Not video.
 - **Offline every night (off):** choose up to ten feeds (Home, Popular, All, your custom feeds and communities) and they are saved every night on Wi-Fi while the phone charges, with comments and images. Without a connection the feed shows what was saved and when. You decide how long posts are kept, from a day to a month, see the space used, and can remove it all at once. Settings › Media & links › Offline reading.
 - **Save a community or custom feed for offline** from its sort menu, now or every night; Hide read posts is in the same menu, in communities and custom feeds too. Settings › Media & links › Offline reading has **Open saved copy** for each feed, to read what was saved on purpose.
-- **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction. The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures.
+- **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction. The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures. Inbox rows swipe too: mark read (or unread again in the mod queue and Modmail), and dismiss an Activity row or archive a Modmail conversation (next release).
 - **Flair:** tap a post's flair to search that flair in the community, newest first.
 - **Long web addresses are shown short** in posts, comments and on a link post's card (host and the start of the path), and a long press on a link gives Share, Copy, Open in browser and Copy original link. The post keeps the whole address.
 - **Copy…** in a post's or comment's menu: copy the text, select part of it, copy the Reddit link, or pick one of the web links in it.
@@ -74,7 +74,7 @@ New here? The [README](README.md) has the short version.
 - **Mod tools** per community: the queue, the mod log, user management (ban, mute, approve) and the moderator team with permissions. Moderators also get the Removed, Edited and Unmoderated lists, and a REMOVED mark on posts. Queue cards show why an item is there: report reasons, held by AutoModerator or Reddit's filters, who removed it and why, with a picture, flair and age. The banned, muted and approved lists load as you scroll, and your private note on a user shows on queue cards.
 - **One Moderate menu** on every post and comment: approve, remove, spam, change flair, lock, distinguish, reports. Ban or mute the author from it (the editor opens filled in), and undo a removal from the notice.
 - **Removal reasons** and an optional message to the author; a reason with a message turns the message on. Saved responses.
-- **Modmail** with replies and internal notes. A cross-community queue in the Inbox.
+- **Modmail** with replies and internal notes. A cross-community queue in the Inbox. The Mod, Queue and Modmail tabs and the Inbox badge count before you open them; a queue item can be marked read on your phone, and the whole queue or all Modmail marked read at once (next release).
 
 ## Stay informed
 
