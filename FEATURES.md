@@ -121,7 +121,7 @@ New here? The [README](README.md) has the short version.
 ## Install and update
 
 - Android 8.0 or newer. You need your own Reddit Client ID once ([how](https://brealorg.github.io/subshell/get-started/)).
-- **Updates inside the app:** Settings › Updates. The APK is checked against a published SHA-256 before Android is asked to install it. On Android 12 and newer, updates after 1.0.14 install without Android asking a second time, and the app says when an update has finished.
+- **Updates inside the app:** Settings › Updates. The APK is checked against a published SHA-256 before Android is asked to install it. On Android 12 and newer, the app installs its later updates without Android asking a second time, and says when an update has finished.
 - **What's new** shows after an update. The full history is the [changelog](https://brealorg.github.io/subshell/changelog/).
 
 ## Not supported
