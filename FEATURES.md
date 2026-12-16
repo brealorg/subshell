@@ -8,7 +8,7 @@ New here? The [README](README.md) has the short version.
 ## Read
 
 - **Feeds:** Home, Popular, All, and custom feeds you create, edit and favourite. Four layouts: Large, Compact, List (thumbnail on either side), Grid.
-- **Sorting:** Best, Hot, New, Rising, Top, Controversial, with a time range where Reddit offers one. Each community remembers its own sort. Home, Popular and All each keep their own sort (next release).
+- **Sorting:** Best, Hot, New, Rising, Top, Controversial, with a time range where Reddit offers one. Each community remembers its own sort. Home, Popular and All each keep their own sort.
 - **Start feed and default sorts:** choose whether the app opens on Home, Popular or All, how those feeds are sorted, and how a community is sorted until you pick a sort there. Settings › Feeds & content › Feeds.
 - **Your place is kept.** A feed stays where it was when you open a post and go back, per account, and when you switch to another feed and come back; only a tap on the Home tab takes Home to the top. Resume where you left off after the app was closed (off), either as you left it or by loading new posts and finding your place within four pages.
 - **No "load more" buttons.** Pages and replies load as you scroll.
@@ -16,7 +16,7 @@ New here? The [README](README.md) has the short version.
 - **Pinned posts** as cards or a compact row. A row saying how many posts your filters hid, with a way to show them. A scroll indicator on feeds and threads.
 - **Save for offline:** the top 50 posts of your feed with their comment threads and images. Not video.
 - **Offline every night (off):** choose up to ten feeds (Home, Popular, All, your custom feeds and communities) and they are saved every night on Wi-Fi while the phone charges, with comments and images. Without a connection the feed shows what was saved and when. You decide how long posts are kept, from a day to a month, see the space used, and can remove it all at once. Settings › Media & links › Offline reading.
-- **Save a community or custom feed for offline (next release)** from its sort menu, now or every night; Hide read posts is in the same menu, in communities and custom feeds too. Settings › Media & links › Offline reading has **Open saved copy** for each feed, to read what was saved on purpose.
+- **Save a community or custom feed for offline** from its sort menu, now or every night; Hide read posts is in the same menu, in communities and custom feeds too. Settings › Media & links › Offline reading has **Open saved copy** for each feed, to read what was saved on purpose.
 - **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction. The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures.
 - **Flair:** tap a post's flair to search that flair in the community, newest first.
 - **Long web addresses are shown short** in posts, comments and on a link post's card (host and the start of the path), and a long press on a link gives Share, Copy, Open in browser and Copy original link. The post keeps the whole address.
@@ -26,30 +26,30 @@ New here? The [README](README.md) has the short version.
 ## Threads
 
 - **Replies load by themselves,** with guide lines or parent connectors; thread colours by depth or in one colour (off).
-- **Find in thread:** search the comments, step through matches, open collapsed branches, and limit it to the post author's comments with the OP chip. It says why a search stopped (the rate limit, its limit of pages, or the end), and Next after the last match reads on (next release).
-- **New comments** since your last visit are highlighted and counted in the header. A tap on the count steps to the next new one (next release).
+- **Find in thread:** search the comments, step through matches, open collapsed branches, and limit it to the post author's comments with the OP chip. It says why a search stopped (the rate limit, its limit of pages, or the end), and Next after the last match reads on.
+- **New comments** since your last visit are highlighted and counted in the header. A tap on the count steps to the next new one.
 - **Jump** to the next or previous top-level comment (off).
 - **Comment sort:** Best, Top, New, Controversial, Old. Reddit's suggested sort is used for you.
-- **Live:** in the comment sort menu. Reads the thread every 15 seconds while it is on screen, replies included. New comments come in at the top; further down they wait behind "3 new comments" and nothing you read moves. It slows down before Reddit's rate limit and says for how long it stopped, with Turn on again (next release).
-- **Follow a post:** Follow in a post's menu tells you about new comments, with one notification per post and a line in Inbox › Activity. Up to ten posts are checked; one that is locked, archived, removed or quiet for a week stops by itself. Your followed posts are under You › Library › Following. Settings › Notifications › Notification types turns the notifications off. A post that stopped can be followed again from its menu (next release).
+- **Live:** in the comment sort menu. Reads the thread every 15 seconds while it is on screen, replies included. New comments come in at the top; further down they wait behind "3 new comments" and nothing you read moves. It slows down before Reddit's rate limit and says for how long it stopped, with Turn on again.
+- **Follow a post:** Follow in a post's menu tells you about new comments, with one notification per post and a line in Inbox › Activity. Up to ten posts are checked; one that is locked, archived, removed or quiet for a week stops by itself. Your followed posts are under You › Library › Following. Settings › Notifications › Notification types turns the notifications off. A post that stopped can be followed again from its menu.
 - **Collapse** a comment by tapping it or its header. Collapse long post text (off).
 - **Comments show** avatars, code blocks with a copy button, spoilers, and inline images and GIFs, which can load always, only on Wi-Fi or when you tap them (Settings › Media & links). Choice of three code fonts.
 - **Jump to a comment** from a link, a notification or a comment you just wrote.
 
 ## Find
 
-- **Search** posts, communities and people from one field: all of Reddit or just the current community. Sort and time range. Recent searches; recent searches, people and communities can be removed one by one, with Undo (next release).
+- **Search** posts, communities and people from one field: all of Reddit or just the current community. Sort and time range. Recent searches; recent searches, people and communities can be removed one by one, with Undo.
 - **Paste a Reddit link** to open it in the app. Links to reddit.com and redd.it open in the app: posts, comments, communities, users, searches, wiki pages and custom feeds.
 - **Saved searches:** up to 50 per account.
 - **Language filter** for search and discovery: results in languages you did not pick are hidden, decided on the device (Android 10+, off).
 - **Communities:** join, leave, favourite; About, rules, moderators and a read-only wiki (pages show when they were last edited; a page only in Reddit's new Wiki opens on reddit.com; config pages read as text); your own flair; quarantined communities you can opt in to.
-- **Profiles** with posts and comments; block and unblock. Your own library: saved, upvoted, downvoted, hidden, drafts. A profile's Comments tab sorts like its Posts tab (next release).
-- **Saved, searched and in folders:** search everything you have saved, posts and comments, narrow it to a community, and put items in your own folders. Reddit doesn't see the folders. A post its moderators remove stays in your library with its title after Reddit's own list drops it; one its author deletes keeps only its title. Unsave can be undone. Long-press to select several items and add them to a folder, take them out of one or unsave them, with one Undo (next release).
+- **Profiles** with posts and comments; block and unblock. Your own library: saved, upvoted, downvoted, hidden, drafts. A profile's Comments tab sorts like its Posts tab.
+- **Saved, searched and in folders:** search everything you have saved, posts and comments, narrow it to a community, and put items in your own folders. Reddit doesn't see the folders. A post its moderators remove stays in your library with its title after Reddit's own list drops it; one its author deletes keeps only its title. Unsave can be undone. Long-press to select several items and add them to a folder, take them out of one or unsave them, with one Undo.
 - **Follow, message and share from a profile:** one Follow button opens Follow, Message, Block and Share; Follow uses Reddit's own follow, and the people you follow are listed under You › Library › Following.
 
 ## Photos and video
 
-- **Galleries** and a **full-screen viewer** with zoom, share and save to Downloads. Captions as overlay, below or hidden. GIFs zoom like pictures, and the full-screen gallery viewer can download all (next release). Saving or sharing a video shows how far it is and can be cancelled, and a failed save or share says why (next release).
+- **Galleries** and a **full-screen viewer** with zoom, share and save to Downloads. Captions as overlay, below or hidden. GIFs zoom like pictures, and the full-screen gallery viewer can download all. Saving or sharing a video shows how far it is and can be cancelled, and a failed save or share says why.
 - **Lighter feed pictures:** cards and gallery tiles load the copy Reddit has scaled for your screen instead of the full-size original; the full-screen viewer, share and save still use the original, and Save for offline stores the feed copy.
 - **Small pictures stay small:** tiles in the List, Compact and Grid layouts load the smallest copy Reddit offers that fills the tile, and are decoded to that size, so each picture uses less memory and usually less data.
 - **Pictures kept on the phone:** pictures you have seen are kept in a cache of up to 512 MB, so reopening the app does not download them again; Settings › Media & links › Media cache shows the size and clears it with the video cache.
@@ -66,28 +66,28 @@ New here? The [README](README.md) has the short version.
 - **Post composer** for text, link and media (up to 20 images) with community picker, flair, title, formatting toolbar and preview. It checks the community's posting requirements before you send and shows them on the field they apply to; when Reddit refuses a post or comment, it says why in Reddit's own words.
 - **Comment composer** with image and GIF where the community allows them. Reply, edit and delete your own comments; edit, manage (flair, NSFW, spoiler) and delete your own posts.
 - **Drafts** for posts and replies. **Crosspost.** **Mention suggestions:** typing `@` or `u/` suggests people from the thread first.
-- **Private notes** on usernames: a colour label and a note, never sent to Reddit. Every note is listed under You › Library › Notes, to find, edit or remove (next release).
+- **Private notes** on usernames: a colour label and a note, never sent to Reddit. Every note is listed under You › Library › Notes, to find, edit or remove.
 - **Share into subshell** from other apps (off).
 
 ## Moderate
 
-- **Mod tools** per community: the queue, the mod log, user management (ban, mute, approve) and the moderator team with permissions. Moderators also get the Removed, Edited and Unmoderated lists, and a REMOVED mark on posts. Queue cards show why an item is there: report reasons, held by AutoModerator or Reddit's filters, who removed it and why, with a picture, flair and age. The banned, muted and approved lists load as you scroll, and your private note on a user shows on queue cards (next release).
-- **One Moderate menu** on every post and comment: approve, remove, spam, change flair, lock, distinguish, reports. Ban or mute the author from it (the editor opens filled in), and undo a removal from the notice (next release).
+- **Mod tools** per community: the queue, the mod log, user management (ban, mute, approve) and the moderator team with permissions. Moderators also get the Removed, Edited and Unmoderated lists, and a REMOVED mark on posts. Queue cards show why an item is there: report reasons, held by AutoModerator or Reddit's filters, who removed it and why, with a picture, flair and age. The banned, muted and approved lists load as you scroll, and your private note on a user shows on queue cards.
+- **One Moderate menu** on every post and comment: approve, remove, spam, change flair, lock, distinguish, reports. Ban or mute the author from it (the editor opens filled in), and undo a removal from the notice.
 - **Removal reasons** and an optional message to the author; a reason with a message turns the message on. Saved responses.
 - **Modmail** with replies and internal notes. A cross-community queue in the Inbox.
 
 ## Stay informed
 
 - **Inbox:** replies, mentions, private messages, Reddit notices and, for moderators, Mod. Mark read, dismiss, select.
-- **Notifications** per type: replies, mentions, mentions in posts, private messages, Reddit notices, Modmail. Messages arrive as conversations and can be answered from the notification. Replies, mentions and messages have Mark as read, and a watched community's notification has Turn off for r/name (next release). When Android has turned notifications off, Settings says so and opens Android's page (next release). Each type has its own category in Android's notification settings, so each can have its own sound, vibration and Do Not Disturb choice, and Notification types says when Android has turned one off (next release).
+- **Notifications** per type: replies, mentions, mentions in posts, private messages, Reddit notices, Modmail. Messages arrive as conversations and can be answered from the notification. Replies, mentions and messages have Mark as read, and a watched community's notification has Turn off for r/name. When Android has turned notifications off, Settings says so and opens Android's page. Each type has its own category in Android's notification settings, so each can have its own sound, vibration and Do Not Disturb choice, and Notification types says when Android has turned one off.
 - **New-post notifications** for up to ten communities you watch, and optionally each new comment. Each one says what arrived and where ("New post in r/name") and shows the community's icon, except for NSFW posts and hidden content.
 - **What watched communities brought** is listed in Inbox › Activity, one row per community and check ("5 new posts in r/name"), so nothing is lost when a notification is swiped away; it works with notifications turned off too, and what you read stays on the phone. While Inbox notifications are on, a post that names you as u/yourname shows there too (Reddit's own inbox lists mentions in comments only).
 - **Direct Chat** and private messages: text, images and GIFs, reactions, typing indicator, delete your own.
-- **Widgets** for the Inbox and for posts from Home or a community; the Posts widget leaves out what Home leaves out (content filters, hidden posts, read posts with Hide read). **Launcher shortcuts** for communities (off). The Posts widget says when it was updated and why it is empty (next release).
+- **Widgets** for the Inbox and for posts from Home or a community; the Posts widget leaves out what Home leaves out (content filters, hidden posts, read posts with Hide read). **Launcher shortcuts** for communities (off). The Posts widget says when it was updated and why it is empty.
 
 ## Control what you see
 
-- **Content filters:** words, communities, users, domains and flair, everywhere or in one community. Nothing changes on Reddit. **Filter…** in a post's menu adds its author, its link's domain or its flair, and a post shown through the filter row says which rule hid it (next release). Filtered users can be folded in comment sections too (off) (next release).
+- **Content filters:** words, communities, users, domains and flair, everywhere or in one community. Nothing changes on Reddit. **Filter…** in a post's menu adds its author, its link's domain or its flair, and a post shown through the filter row says which rule hid it. Filtered users can be folded in comment sections too (off).
 - **Topic filter:** hide communities in Popular and All that say they are about a word you choose (in their title, description or name), with a preview of what it would hide. Communities you joined, and any you mark "Don't hide", stay. Settings › Feeds & content › Content filters › Topics.
 - **Account filter** (off): in Popular and All, hide posts from accounts under a comment karma or account age you choose, over a post karma you choose, or with a hidden profile and little karma; decided before the page is shown, so nothing disappears while you read. It can also fold such comments in threads outside your communities, with a count in the thread and a tap to read one; replies to you stay open. Your communities, people you follow, moderators and admins are always shown. Settings › Feeds & content › Content filters.
 - **Mute a community** for an hour, a day, a week, until a date or for good. Choose whether a direct visit shows posts or only About.
@@ -98,7 +98,7 @@ New here? The [README](README.md) has the short version.
 ## Look and feel
 
 - Light, dark or system theme, dynamic colour (Android 12+), pure black. UI size 85 to 110 % and text size 85 to 130 %. Vote buttons as thumbs or arrows, with vote colours.
-- **Theme & colours:** wallpaper colours or one of nine basic colours, each in five styles (Tonal spot, Neutral, Vibrant, Expressive, Monochrome), with contrast at Standard, Medium or High or following Android. Subshell's own orange stays as it was. Settings › Appearance, at the top of the page. Each colour swatch shows the colour you get with the style and contrast in use, Expressive keeps the hue you pick, and each style says what it does to your colour (next release).
+- **Theme & colours:** wallpaper colours or one of nine basic colours, each in five styles (Tonal spot, Neutral, Vibrant, Expressive, Monochrome), with contrast at Standard, Medium or High or following Android. Subshell's own orange stays as it was. Settings › Appearance, at the top of the page. Each colour swatch shows the colour you get with the style and contrast in use, Expressive keeps the hue you pick, and each style says what it does to your colour.
 - Left- or right-handed controls and side menu. Top and bottom bars that hide on scroll. Navigation labels. Communities written as r/name, /r/name or name.
 - Tablets and foldables: navigation rail, list and detail side by side (the split avoids a foldable's hinge), tabletop posture for video. Settings follows your one- or two-pane choice and keeps its page when you fold or rotate.
 - Motion follows Android's Remove animations, TalkBack actions on feed cards, 48 dp touch targets.
@@ -121,7 +121,7 @@ New here? The [README](README.md) has the short version.
 ## Install and update
 
 - Android 8.0 or newer. You need your own Reddit Client ID once ([how](https://brealorg.github.io/subshell/get-started/)).
-- **Updates inside the app:** Settings › Updates. The APK is checked against a published SHA-256 before Android is asked to install it. On Android 12 and newer, updates after 1.0.14 install without Android asking a second time, and the app says when an update has finished (next release).
+- **Updates inside the app:** Settings › Updates. The APK is checked against a published SHA-256 before Android is asked to install it. On Android 12 and newer, updates after 1.0.14 install without Android asking a second time, and the app says when an update has finished.
 - **What's new** shows after an update. The full history is the [changelog](https://brealorg.github.io/subshell/changelog/).
 
 ## Not supported
