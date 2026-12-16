@@ -163,7 +163,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 - **New-post notifications** for up to ten communities you watch, and optionally each new comment. Each one says what arrived and where ("New post in r/name") and shows the community's icon, except for NSFW posts and hidden content.
 - **What watched communities brought** is listed in Inbox › Activity, one row per community and check ("5 new posts in r/name"), so nothing is lost when a notification is swiped away; it works with notifications turned off too, and what you read stays on the phone. While Inbox notifications are on, a post that names you as u/yourname shows there too (Reddit's own inbox lists mentions in comments only).
 - **Direct Chat** and private messages: text, images and GIFs, reactions, typing indicator, delete your own.
-- **Widgets** for the Inbox and for posts from Home or a community; the Posts widget leaves out what Home leaves out (content filters, hidden posts, read posts with Hide read). **Launcher shortcuts** for communities (off). The Posts widget says when it was updated and why it is empty.
+- **Widgets** for the Inbox and for posts from Home or a community; the Posts widget leaves out what Home leaves out (content filters, hidden posts, read posts with Hide read). **Launcher shortcuts** for communities (off). The Posts widget says when it was updated and why it is empty. The widgets wear the colour, style, contrast, light/dark and Black you pick in Settings › Appearance (next release).
 
 </details>
 
