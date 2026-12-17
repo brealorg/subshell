@@ -150,7 +150,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 - **Mod tools** per community: the queue, the mod log, user management (ban, mute, approve) and the moderator team with permissions. Moderators also get the Removed, Edited and Unmoderated lists, and a REMOVED mark on posts. Queue cards show why an item is there: report reasons, held by AutoModerator or Reddit's filters, who removed it and why, with a picture, flair and age. The banned, muted and approved lists load as you scroll, and your private note on a user shows on queue cards.
 - **One Moderate menu** on every post and comment: approve, remove, spam, change flair, lock, distinguish, reports. Ban or mute the author from it (the editor opens filled in), and undo a removal from the notice.
-- **Removal reasons** and an optional message to the author; a reason with a message turns the message on. Saved responses. Placeholders such as `{{author}}` and the post's title and link are filled in before you send (next release).
+- **Removal reasons** and an optional message to the author; a reason with a message turns the message on. Saved responses, also in Modmail replies and ban messages (next release). Placeholders such as `{{author}}` and the post's title and link are filled in before you send (next release).
 - **Modmail** with replies and internal notes. A cross-community queue in the Inbox. The Mod, Queue and Modmail tabs and the Inbox badge count before you open them; a queue item can be marked read on your phone, and the whole queue or all Modmail marked read at once (next release).
 
 </details>
