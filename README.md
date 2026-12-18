@@ -3,7 +3,7 @@
 **An independent Android client for Reddit**, for people who read and moderate a lot.
 No ads, no analytics, no tracking.
 
-**[Download Subshell 1.0.14](https://github.com/brealorg/subshell/releases/tag/v1.0.14)** ·
+**[Download Subshell 1.0.15](https://github.com/brealorg/subshell/releases/tag/v1.0.15)** ·
 [Get started](https://brealorg.github.io/subshell/get-started/) ·
 [Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.brealorg.subshell%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbrealorg%2Fsubshell%22%2C%22author%22%3A%22brealorg%22%2C%22name%22%3A%22subshell%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D) ·
 [Website](https://brealorg.github.io/subshell/) ·
@@ -43,7 +43,7 @@ No ads, no analytics, no tracking.
   <img src="site/assets/tour/theme-dark-purple-vibrant.webp" alt="r/space in the dark theme with purple in the Vibrant style." width="160">
 </p>
 
-**Account filter** (new in 1.0.14, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
+**Account filter** (new in 1.0.15, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
 
 <p align="center">
   <img src="site/assets/screenshots/account-filter-settings.webp"
@@ -234,7 +234,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 ## Get started
 
-1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.14).
+1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.15).
    Each release has a `.sha256` checksum and a release record, so a damaged download shows up.
    The checksum sits next to the APK, so it only catches a damaged download. To check that the APK
    is really signed by subshell, compare its signing certificate with this SHA-256 fingerprint:
@@ -252,14 +252,14 @@ Settings › Updates downloads the release APK from GitHub, checks it against th
 published SHA-256 and hands it to Android, which asks you before it installs.
 
 <!-- RELEASETOOL02_WHATS_NEW_START -->
-## What's new in 1.0.14
+## What's new in 1.0.15
 
-Theme colours that match what you pick, Undo in more places, and many refinements to what is already there
+Widgets with pictures and your theme, swipe in the Inbox, and better tools for moderators
 
-- A theme colour is now the accent you get: the swatches show the real result, Expressive keeps your hue, and each style says what it does to the colour.
-- Filter… in a post's menu hides its author, domain or flair, and a post shown through "N hidden by your filters" says which rule hid it.
-- Filtered users can also be folded in comment sections (off by default, Content filters › Users).
-- Save a community or custom feed for offline reading from its menu, and open a saved copy when you choose. Hide read posts works there too.
+- The Inbox and Posts widgets wear your theme colours, a Posts row shows its picture, and each widget has its own setup for pictures and background (Android 12+).
+- Inbox rows swipe like posts: left marks read, right dismisses or archives (Settings › Swipe actions › Inbox). The mod queue and Modmail can be marked read at once.
+- Removal reasons fill in their placeholders, such as {{author}} and the post's title, and saved responses now work in Modmail replies and ban messages too.
+- Diagnostics say what failed, where and in which version. An optional detailed log (off by default) stays sealed on the phone and is shared only if you choose.
 
 [All release notes](https://brealorg.github.io/subshell/changelog/)
 <!-- RELEASETOOL02_WHATS_NEW_END -->
