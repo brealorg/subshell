@@ -98,7 +98,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 - **Live:** in the comment sort menu. Reads the thread every 15 seconds while it is on screen, replies included. New comments come in at the top; further down they wait behind "3 new comments" and nothing you read moves. It slows down before Reddit's rate limit and says for how long it stopped, with Turn on again.
 - **Follow a post:** Follow in a post's menu tells you about new comments, with one notification per post and a line in Inbox › Activity. Up to ten posts are checked; one that is locked, archived, removed or quiet for a week stops by itself. Your followed posts are under You › Library › Following. Settings › Notifications › Notification types turns the notifications off. A post that stopped can be followed again from its menu.
 - **Collapse** a comment by tapping it or its header. Collapse long post text (off).
-- **Comments show** avatars, code blocks with a copy button, spoilers, and inline images and GIFs, which can load always, only on Wi-Fi or when you tap them (Settings › Media & links). Choice of three code fonts.
+- **Comments show** avatars, code blocks with a copy button, spoilers, and inline images and GIFs, which can load always, only on Wi-Fi or when you tap them (Settings › Media & links). Choice of three code fonts. **(next release)** A video uploaded in a comment or a text post shows its first frame and its length instead of an address; a tap plays it full screen, a long press shares or saves it.
 - **Jump to a comment** from a link, a notification or a comment you just wrote.
 
 </details>
