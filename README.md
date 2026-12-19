@@ -43,7 +43,7 @@ No ads, no analytics, no tracking.
   <img src="site/assets/tour/theme-dark-purple-vibrant.webp" alt="r/space in the dark theme with purple in the Vibrant style." width="160">
 </p>
 
-**Account filter** (new in 1.0.15, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
+**Account filter** (new in 1.0.12, off by default): keep new or low-karma accounts out of All and Popular, and fold their comments in threads outside your communities.
 
 <p align="center">
   <img src="site/assets/screenshots/account-filter-settings.webp"
