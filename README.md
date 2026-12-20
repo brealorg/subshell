@@ -3,7 +3,7 @@
 **An independent Android client for Reddit**, for people who read and moderate a lot.
 No ads, no analytics, no tracking.
 
-**[Download Subshell 1.0.15](https://github.com/brealorg/subshell/releases/tag/v1.0.15)** ·
+**[Download Subshell 1.0.16](https://github.com/brealorg/subshell/releases/tag/v1.0.16)** ·
 [Get started](https://brealorg.github.io/subshell/get-started/) ·
 [Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.brealorg.subshell%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbrealorg%2Fsubshell%22%2C%22author%22%3A%22brealorg%22%2C%22name%22%3A%22subshell%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D) ·
 [Website](https://brealorg.github.io/subshell/) ·
@@ -234,7 +234,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 ## Get started
 
-1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.15).
+1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.16).
    Each release has a `.sha256` checksum and a release record, so a damaged download shows up.
    The checksum sits next to the APK, so it only catches a damaged download. To check that the APK
    is really signed by subshell, compare its signing certificate with this SHA-256 fingerprint:
@@ -252,14 +252,14 @@ Settings › Updates downloads the release APK from GitHub, checks it against th
 published SHA-256 and hands it to Android, which asks you before it installs.
 
 <!-- RELEASETOOL02_WHATS_NEW_START -->
-## What's new in 1.0.15
+## What's new in 1.0.16
 
-Widgets with pictures and your theme, swipe in the Inbox, and better tools for moderators
+A clearer picture viewer, all pictures of a gallery at once, your usage in bars, and a little Christmas snow
 
-- The Inbox and Posts widgets wear your theme colours, a Posts row shows its picture, and each widget has its own setup for pictures and background (Android 12+).
-- Inbox rows swipe like posts: left marks read, right dismisses or archives (Settings › Swipe actions › Inbox). The mod queue and Modmail can be marked read at once.
-- Removal reasons fill in their placeholders, such as {{author}} and the post's title, and saved responses now work in Modmail replies and ban messages too.
-- Diagnostics say what failed, where and in which version. An optional detailed log (off by default) stays sealed on the phone and is shared only if you choose.
+- The picture viewer has the title on top and Share and Download below. A gallery can show all its pictures in a grid, and you choose how long the buttons stay.
+- Your reading is now Usage, its own area in Settings with a bar for each day or month. It is off until you turn it on, and you choose how long counts are kept.
+- Topics are suggested from the communities you muted, such as anime or gacha games. Nothing is hidden until you add them (Content filters › Topics).
+- All asks Reddit to leave out the communities you muted, so it stays full of posts however many you mute.
 
 [All release notes](https://brealorg.github.io/subshell/changelog/)
 <!-- RELEASETOOL02_WHATS_NEW_END -->
