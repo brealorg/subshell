@@ -79,8 +79,8 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 - **Save for offline:** the top 50 posts of your feed with their comment threads and images. Not video.
 - **Offline every night (off):** choose up to ten feeds (Home, Popular, All, your custom feeds and communities) and they are saved every night on Wi-Fi while the phone charges, with comments and images. Without a connection the feed shows what was saved and when. You decide how long posts are kept, from a day to a month, see the space used, and can remove it all at once. Settings › Media & links › Offline reading.
 - **Save a community or custom feed for offline** from its sort menu, now or every night; Hide read posts is in the same menu, in communities and custom feeds too. Settings › Media & links › Offline reading has **Open saved copy** for each feed, to read what was saved on purpose.
-- **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction. The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures. Inbox rows swipe too: mark read (or unread again in the mod queue and Modmail), and dismiss an Activity row or archive a Modmail conversation.
-- **Flair:** tap a post's flair to search that flair in the community, newest first.
+- **Swipe actions** on posts and comments: upvote, downvote, save, hide or nothing, per direction. The action runs when you let go; pick a swipe distance and try it on a card in Settings › Navigation & gestures. Inbox rows swipe too: mark read (or unread again in the mod queue and Modmail), and dismiss an Activity row or archive a Modmail conversation. Comments on a profile and in Saved swipe like comments in a thread, and their menu has Share and Copy **(next release)**.
+- **Flair:** tap a post's flair to search that flair in the community, newest first. Compact and List cards show the flair too **(next release)**.
 - **Long web addresses are shown short** in posts, comments and on a link post's card (host and the start of the path), and a long press on a link gives Share, Copy, Open in browser and Copy original link. The post keeps the whole address.
 - **Copy…** in a post's or comment's menu: copy the text, select part of it, copy the Reddit link, or pick one of the web links in it.
 - **Random community,** placed where you choose (off), with Random NSFW beside it while NSFW posts show; both draw from all of Reddit, small communities too, skip your latest picks and communities with no posts in a month, and **Another one** draws again in its place.
@@ -138,7 +138,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 <summary><strong>Write</strong></summary>
 
 - **Post composer** for text, link and media (up to 20 images) with community picker, flair, title, formatting toolbar and preview. It checks the community's posting requirements before you send and shows them on the field they apply to; when Reddit refuses a post or comment, it says why in Reddit's own words.
-- **Comment composer** with image and GIF where the community allows them. Reply, edit and delete your own comments; edit, manage (flair, NSFW, spoiler) and delete your own posts.
+- **Comment composer** with image and GIF where the community allows them. Reply, edit and delete your own comments; edit, manage (flair, NSFW, spoiler) and delete your own posts. A locked or archived thread says so instead of offering Reply **(next release)**.
 - **Drafts** for posts and replies. **Crosspost.** **Mention suggestions:** typing `@` or `u/` suggests people from the thread first.
 - **Private notes** on usernames: a colour label and a note, never sent to Reddit. Every note is listed under You › Library › Notes, to find, edit or remove.
 - **Share into subshell** from other apps (off).
