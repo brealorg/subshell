@@ -3,7 +3,7 @@
 **An independent Android client for Reddit**, for people who read and moderate a lot.
 No ads, no analytics, no tracking.
 
-**[Download Subshell 1.0.16](https://github.com/brealorg/subshell/releases/tag/v1.0.16)** ·
+**[Download Subshell 1.0.17](https://github.com/brealorg/subshell/releases/tag/v1.0.17)** ·
 [Get started](https://brealorg.github.io/subshell/get-started/) ·
 [Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.brealorg.subshell%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbrealorg%2Fsubshell%22%2C%22author%22%3A%22brealorg%22%2C%22name%22%3A%22subshell%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D) ·
 [Website](https://brealorg.github.io/subshell/) ·
@@ -234,7 +234,7 @@ Open a group to see every feature in it. **(off)** means it is off until you tur
 
 ## Get started
 
-1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.16).
+1. **Install the APK.** Download the signed APK from [GitHub Releases](https://github.com/brealorg/subshell/releases/tag/v1.0.17).
    Each release has a `.sha256` checksum and a release record, so a damaged download shows up.
    The checksum sits next to the APK, so it only catches a damaged download. To check that the APK
    is really signed by subshell, compare its signing certificate with this SHA-256 fingerprint:
@@ -252,14 +252,14 @@ Settings › Updates downloads the release APK from GitHub, checks it against th
 published SHA-256 and hands it to Android, which asks you before it installs.
 
 <!-- RELEASETOOL02_WHATS_NEW_START -->
-## What's new in 1.0.16
+## What's new in 1.0.17
 
-A clearer picture viewer, all pictures of a gallery at once, your usage in bars, and a little Christmas snow
+Full-screen pictures that follow your finger and fly back to their place, a switch for the snow, and refinements across the app
 
-- The picture viewer has the title on top and Share and Download below. A gallery can show all its pictures in a grid, and you choose how long the buttons stay.
-- Your reading is now Usage, its own area in Settings with a bar for each day or month. It is off until you turn it on, and you choose how long counts are kept.
-- Topics are suggested from the communities you muted, such as anime or gacha games. Nothing is hidden until you add them (Content filters › Topics).
-- All asks Reddit to leave out the communities you muted, so it stays full of posts however many you mute.
+- Swipe a picture, GIF, gallery or video up or down to close it. It follows your finger, the screen behind shows through, and it flies back to its place.
+- Choose which way a swipe closes full-screen media, how it opens and closes, and how fast (Settings › Media & links).
+- The December snow while a list refreshes has its own switch: Settings › Appearance › Snow while refreshing. The hat and greeting stay.
+- Compact and List cards show the post's flair. Comments on a profile and in Saved swipe like comments in a thread, with Share and Copy in their menu.
 
 [All release notes](https://brealorg.github.io/subshell/changelog/)
 <!-- RELEASETOOL02_WHATS_NEW_END -->
